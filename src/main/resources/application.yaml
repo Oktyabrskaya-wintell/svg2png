@@ -1,0 +1,19 @@
+svg:
+  converter:
+    # 输入目录（SVG文件所在目录）
+    input-directory: C:\
+
+    # 输出目录（PNG文件输出目录，留空则与输入目录相同）
+    output-directory: C:\
+
+    # 是否递归处理子目录
+    recursive: true
+
+    # PNG 图片质量 (0.0-1.0)
+    png-quality: 1.0
+
+    # 输出图片宽度（像素），设置为0或与height一起不设置则使用SVG原始尺寸
+    width: 2048
+
+    # 输出图片高度（像素），设置为0或与width一起不设置则使用SVG原始尺寸
+    height: 2048
