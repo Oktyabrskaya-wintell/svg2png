@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SVG to PNG Converter
 
 一个将 SVG 文件转换为 PNG 格式的 Java 应用程序。
@@ -61,3 +62,7 @@ src/main/java/
 - `batik-transcoder` - SVG 转 PNG 等格式
 - `batik-codec` - 图像编解码支持
 - `snakeyaml` - YAML 配置解析
+
+## 项目说明
+
+批量转换svg文件为png文件
